@@ -1,0 +1,32 @@
+{
+  "name": "deadlink-scout",
+  "version": "0.1.0",
+  "description": "Scan Markdown and HTML files for broken links, missing local files, and invalid anchors.",
+  "type": "module",
+  "bin": {
+    "deadlink-scout": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "for file in src/*.js test/*.js; do node --check \"$file\"; done",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "deadlink",
+    "links",
+    "markdown",
+    "html",
+    "documentation",
+    "ci"
+  ],
+  "author": "Yinglong Zhang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
